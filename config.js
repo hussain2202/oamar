@@ -4,7 +4,7 @@
 
 const SITE_CONFIG = {
   // 1. كلمة السر لفتح الظرف
-  password: "5/12/2026",
+  password: "26/11/2026",
 
   // 2. بيانات الظرف في البداية
   envelopeTopLabel: "LOVE",
@@ -32,8 +32,8 @@ const SITE_CONFIG = {
   heroCoverImage: "cover.jpg", // صورة الخلفية الكبيرة في البداية
   counterSectionTitle: "بدايتنا 💞",
   // صيغة التاريخ: السنة-الشهر-اليومTالساعة:الدقيقة:الثانية
-  startDate: "2026-12-05T02:55:00",
-  startDateDisplayText: "💖 سوا من 05-12-2026 💖",
+  startDate: "2026-11-26T02:55:00",
+  startDateDisplayText: "💖 سوا من 26-11-2026 💖",
   counterFooterText: "❤️ كل ثانية بتعدي وانتِ في قلبي",
 
   // 5. قسم الذكريات والصور (تقدر تضيف أي عدد صور عاوزه هنا!)
@@ -41,7 +41,7 @@ const SITE_CONFIG = {
   memories: [
     {
       topTitle: "يوم ما قولتلك بحبك ❤️",
-      dateBadge: "📅 2026-12-05",
+      dateBadge: "📅 2026-11-26",
       image: "photo1.jpg",
       caption: "بحبك"
     },
